@@ -1,4 +1,5 @@
 date,type,name,duration_mins,distance_km,elevation_m,avg_power,np,avg_hr,max_hr,tss,intensity_factor,fitness_ctl,fatigue_atl
+2026-12-03,Swim,Evening Schwimmen,15.0,1.0,0.0,,,115.0,154.0,9.0,30.61,,
 2026-12-02,WeightTraining,Afternoon Krafttraining,55.0,,0.0,,,97.0,136.0,14.0,39.2,,
 2026-12-01,Padel,Afternoon Padel,82.0,,0.0,,,140.0,169.0,66.0,69.53,,
 2026-12-01,Padel,Afternoon Padel,0.0,,0.0,,,105.0,107.0,0.0,,,

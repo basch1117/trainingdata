@@ -1,4 +1,12 @@
 date,type,name,duration_mins,distance_km,elevation_m,avg_power,np,avg_hr,max_hr,tss,intensity_factor,fitness_ctl,fatigue_atl
+2026-12-09,Padel,Evening Padel,93.0,,0.0,,,130.0,159.0,61.0,62.64,,
+2026-12-09,Run,Lunch Laufen,55.0,8.3,119.0,,,133.0,154.0,66.0,82.04,,
+2026-12-08,Swim,Afternoon Schwimmen,31.0,1.4,0.0,,,117.0,155.0,15.0,45.42,,
+2026-12-07,,,,,,,,,,,,,
+2026-12-06,WeightTraining,Afternoon Krafttraining,52.0,,0.0,,,100.0,145.0,15.0,41.66,,
+2026-12-06,Swim,Morning Schwimmen,40.0,2.0,0.0,,,116.0,140.0,18.0,45.16,,
+2026-12-05,Run,Lunch Laufen,53.0,10.0,0.0,,,149.0,169.0,92.0,99.73,,
+2026-12-04,,,,,,,,,,,,,
 2026-12-03,Swim,Evening Schwimmen,15.0,1.0,0.0,,,115.0,154.0,9.0,30.61,,
 2026-12-02,WeightTraining,Afternoon Krafttraining,55.0,,0.0,,,97.0,136.0,14.0,39.2,,
 2026-12-01,Padel,Afternoon Padel,82.0,,0.0,,,140.0,169.0,66.0,69.53,,

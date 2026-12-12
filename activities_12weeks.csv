@@ -1,4 +1,6 @@
 date,type,name,duration_mins,distance_km,elevation_m,avg_power,np,avg_hr,max_hr,tss,intensity_factor,fitness_ctl,fatigue_atl
+2026-12-11,WeightTraining,Afternoon Krafttraining,46.0,,0.0,,,112.0,152.0,17.0,47.12,,
+2026-12-10,Swim,Schwimmen am Nachmittag splits fantasialand,23.0,1.6,0.0,,,115.0,169.0,14.0,36.9,,
 2026-12-09,Padel,Evening Padel,93.0,,0.0,,,130.0,159.0,61.0,62.64,,
 2026-12-09,Run,Lunch Laufen,55.0,8.3,119.0,,,133.0,154.0,66.0,82.04,,
 2026-12-08,Swim,Afternoon Schwimmen,31.0,1.4,0.0,,,117.0,155.0,15.0,45.42,,
@@ -66,5 +68,3 @@ date,type,name,duration_mins,distance_km,elevation_m,avg_power,np,avg_hr,max_hr,
 2026-09-25,Run,Lunch Laufen,69.0,11.8,37.0,,,149.0,159.0,99.0,90.04,,
 2026-09-20,WeightTraining,Morning Krafttraining,49.0,,0.0,,,83.0,133.0,8.0,31.17,,
 2026-09-19,,,,,,,,,,,,,
-2026-09-18,TrailRun,Afternoon Trailrun,94.0,13.0,336.0,,,143.0,164.0,109.0,81.87,,
-2026-09-17,,,,,,,,,,,,,

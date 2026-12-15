@@ -1,27 +1,28 @@
-Training Data Summary: 2026-09-20 to 2026-12-13
+Training Data Summary: 2026-09-22 to 2026-12-15
 ==================================================
 
 WELLNESS AVERAGES
 ------------------------------
 Days tracked: 85
 Avg HRV: None
-Avg Resting HR: 46.0
+Avg Resting HR: 45.0
 Avg Sleep: 7.5 hours
-Avg Fitness (CTL): 42.6
+Avg Fitness (CTL): 42.4
 Peak Fitness (CTL): 47.3
-Avg Fatigue (ATL): 45.8
+Avg Fatigue (ATL): 45.3
 
 TRAINING TOTALS
 ------------------------------
 Total activities: 69
-Total hours: 46.8
+Total hours: 46.0
 Total distance: 194.0 km
-Total TSS: 2174.0
-Avg TSS/activity: 41.0
+Total TSS: 2166.0
+Avg TSS/activity: 42.0
 
 WEEKLY BREAKDOWN
 ------------------------------
 Week         Activities   Hours      TSS       
+2026-W50     1            0          0         
 2026-W49     7            4.1        173.0     
 2026-W48     9            5.4        229.0     
 2026-W47     5            4.5        203.0     
@@ -34,4 +35,3 @@ Week         Activities   Hours      TSS
 2026-W40     7            4.8        214.0     
 2026-W39     3            2.9        230.0     
 2026-W38     2            3.4        140.0     
-2026-W37     1            0.8        8.0       

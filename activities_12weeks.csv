@@ -1,4 +1,7 @@
 date,type,name,duration_mins,distance_km,elevation_m,avg_power,np,avg_hr,max_hr,tss,intensity_factor,fitness_ctl,fatigue_atl
+2026-12-16,,,,,,,,,,,,,
+2026-12-16,Run,Afternoon Laufen,75.0,11.6,187.0,,,142.0,157.0,95.0,87.36,,
+2026-12-15,,,,,,,,,,,,,
 2026-12-14,,,,,,,,,,,,,
 2026-12-12,,,,,,,,,,,,,
 2026-12-11,WeightTraining,Afternoon Krafttraining,46.0,,0.0,,,112.0,152.0,17.0,47.12,,

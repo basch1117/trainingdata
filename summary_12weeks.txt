@@ -1,4 +1,4 @@
-Training Data Summary: 2026-09-29 to 2026-12-22
+Training Data Summary: 2026-09-30 to 2026-12-23
 ==================================================
 
 WELLNESS AVERAGES
@@ -13,7 +13,7 @@ Avg Fatigue (ATL): 45.7
 
 TRAINING TOTALS
 ------------------------------
-Total activities: 74
+Total activities: 75
 Total hours: 45.5
 Total distance: 176.0 km
 Total TSS: 2086.0
@@ -22,7 +22,7 @@ Avg TSS/activity: 39.0
 WEEKLY BREAKDOWN
 ------------------------------
 Week         Activities   Hours      TSS       
-2026-W51     1            0.7        12.0      
+2026-W51     2            0.7        12.0      
 2026-W50     8            3.3        131.0     
 2026-W49     7            4.1        173.0     
 2026-W48     9            5.4        229.0     

@@ -1,4 +1,5 @@
 date,type,name,duration_mins,distance_km,elevation_m,avg_power,np,avg_hr,max_hr,tss,intensity_factor,fitness_ctl,fatigue_atl
+2026-12-27,Swim,Afternoon Schwimmen,36.0,1.6,0.0,,,114.0,138.0,14.0,42.16,,
 2026-12-26,,,,,,,,,,,,,
 2026-12-25,Run,Lunch Laufen,62.0,9.0,129.0,,,132.0,152.0,68.0,80.72,,
 2026-12-25,,,,,,,,,,,,,

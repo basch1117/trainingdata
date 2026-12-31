@@ -1,4 +1,5 @@
 date,type,name,duration_mins,distance_km,elevation_m,avg_power,np,avg_hr,max_hr,tss,intensity_factor,fitness_ctl,fatigue_atl
+2026-12-30,Swim,Afternoon Schwimmen,42.0,1.8,0.0,,,116.0,147.0,19.0,45.17,,
 2026-12-29,,,,,,,,,,,,,
 2026-12-28,WeightTraining,Afternoon Krafttraining,48.0,,0.0,,,103.0,137.0,14.0,41.66,,
 2026-12-27,Swim,Afternoon Schwimmen,36.0,1.6,0.0,,,114.0,138.0,14.0,42.16,,

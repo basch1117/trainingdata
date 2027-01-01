@@ -1,4 +1,5 @@
 date,type,name,duration_mins,distance_km,elevation_m,avg_power,np,avg_hr,max_hr,tss,intensity_factor,fitness_ctl,fatigue_atl
+2026-12-31,Run,Afternoon Laufen,44.0,7.2,88.0,,,143.0,162.0,62.0,92.11,,
 2026-12-30,Swim,Afternoon Schwimmen,42.0,1.8,0.0,,,116.0,147.0,19.0,45.17,,
 2026-12-29,,,,,,,,,,,,,
 2026-12-28,WeightTraining,Afternoon Krafttraining,48.0,,0.0,,,103.0,137.0,14.0,41.66,,
@@ -77,4 +78,3 @@ date,type,name,duration_mins,distance_km,elevation_m,avg_power,np,avg_hr,max_hr,
 2026-10-12,,,,,,,,,,,,,
 2026-10-10,,,,,,,,,,,,,
 2026-10-09,Swim,Afternoon Schwimmen,39.0,1.5,0.0,,,113.0,130.0,16.0,44.6,,
-2026-10-08,VirtualRun,Indoor Laufband 90min UpperZone2,92.0,13.5,0.0,,,146.0,157.0,98.0,80.01,,

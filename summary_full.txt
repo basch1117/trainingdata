@@ -1,9 +1,9 @@
-Training Data Summary: 2000-01-01 to 2027-01-01
+Training Data Summary: 2000-01-01 to 2027-01-02
 ==================================================
 
 WELLNESS AVERAGES
 ------------------------------
-Days tracked: 752
+Days tracked: 753
 Avg HRV: 88.3
 Avg Resting HR: 49.0
 Avg Sleep: 7.5 hours
